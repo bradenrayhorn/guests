@@ -3,6 +3,7 @@ let
   piAgent = pkgs.writeShellScriptBin "pi" ''
     export PI_CODING_AGENT_DIR="$HOME/.pi/agent"
     export PI_OFFLINE=true
+    export PATH="${pkgs.lib.makeBinPath [ pkgs.python3 ]}:$PATH"
     exec ${pkgs-unstable.pi-coding-agent}/bin/pi "$@"
   '';
 in
