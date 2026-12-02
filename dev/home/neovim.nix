@@ -1,5 +1,6 @@
 {
   pkgs,
+  pkgs-unstable,
   inputs,
   lib,
   osConfig,
@@ -128,7 +129,7 @@ let
         prettierd
 
         # lsp
-        pkgs.beamPackages.expert
+        pkgs-unstable.beamPackages.expert
         go
         vscode-langservers-extracted
         css-variables-language-server
