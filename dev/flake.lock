@@ -90,11 +90,11 @@
       },
       "locked": {
         "dir": "guest",
-        "lastModified": 1794195871,
-        "narHash": "sha256-s7ngEaFf23H1qQqMLqGlAT8E2Xx0eE+ehJ+2EpHk9Yg=",
+        "lastModified": 1796445639,
+        "narHash": "sha256-qbk4B+gdH0usopLOJYUTPJNMzAZYMo3uOtX+t+tjWME=",
         "owner": "bradenrayhorn",
         "repo": "vzm",
-        "rev": "55fe1ea3bd8575baf288db81390c43d01741eb98",
+        "rev": "481cd78144719806fe1dee0684387730ae3e14df",
         "type": "github"
       },
       "original": {
