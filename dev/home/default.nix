@@ -47,5 +47,5 @@ in
     "jdks/jdk21".source = "${pkgs.jdk21}/lib/openjdk";
   };
 
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 }
