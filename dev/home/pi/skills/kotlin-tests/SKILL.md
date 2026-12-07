@@ -1,5 +1,5 @@
 ---
-name: kotlin_test
+name: kotlin-tests
 description: Guidance for writing Kotlin tests. Use when writing tests in a Kotlin project.
 disable-model-invocation: true
 ---
